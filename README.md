@@ -6,6 +6,10 @@
 <h1 align="center">Hi 👋 I'm Harsh Kharat</h1>
 <h3 align="center">💻 BCA Student | 🚀 Future MERN Developer | 🔐 Cybersecurity Learner</h3>
 
+<p align="center">
+🌐 <a href="https://69811743c26fc3000894860d--harshkharat.netlify.app/">My Portfolio Website</a>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
@@ -18,9 +22,11 @@
 ---
 
 ## 🚀 My Projects
-👉 Check my projects here:  
-🔗 **LinkedIn Portfolio**  
-https://www.linkedin.com/in/harsh-kharat-a72b2a338/
+👉 Check all projects on my portfolio:  
+🌐 https://69811743c26fc3000894860d--harshkharat.netlify.app/
+
+👉 LinkedIn Portfolio  
+🔗 https://www.linkedin.com/in/harsh-kharat-a72b2a338/
 
 ⭐ Featured Projects
 - 📈 Stock Price Alert System  
