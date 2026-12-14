@@ -39,7 +39,7 @@
 ## 🌐 Connect With Me
 <p align="left">
 <a href="https://twitter.com/study22861"><img src="https://img.icons8.com/color/48/twitter--v1.png" width="40"/></a>
-<a href="https://linkedin.com/in/harsh-kharat-a72b2a338"><img src="https://img.icons8.com/color/48/linkedin.png" width="40"/></a>
+<a href="https://69811743c26fc3000894860d--harshkharat.netlify.app/"><img src="https://img.icons8.com/color/48/linkedin.png" width="40"/></a>
 <a href="https://instagram.com/harsh90115574"><img src="https://img.icons8.com/color/48/instagram-new.png" width="40"/></a>
 <a href="https://leetcode.com/harsh9011557404"><img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" width="40"/></a>
 </p>
